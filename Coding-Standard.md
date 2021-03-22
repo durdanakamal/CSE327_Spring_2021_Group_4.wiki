@@ -1,3 +1,5 @@
+>>  1. * 
+> ***
 Coding Standards: (Java Script)
 
 ###Code Refactoring:
@@ -88,3 +90,4 @@ When a string contains single quotes, they need to be escaped with a backslash (
 1
 2	// Escape single quotes within strings:
 'Note the backslash before the \'single quotes\'';
+* 
