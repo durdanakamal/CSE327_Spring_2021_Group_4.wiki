@@ -14,7 +14,8 @@
 
 **Conclusions**: 
 
-    1. We decided to have biweekly meetings on Mondays and Wednesdays (9:00 PM and 8:00 PM respectively) to discuss the progress of members.
+    1. We decided to have biweekly meetings on Mondays and Wednesdays (9:00 PM and 8:00 PM respectively) 
+       to discuss the progress of members.
 
     2. We have decided to use AWS Firestore as a realtime database for map queries
 
