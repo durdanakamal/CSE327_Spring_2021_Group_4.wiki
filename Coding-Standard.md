@@ -31,4 +31,26 @@ When a string contains single quotes, they need to be escaped with a backslash (
 
 1. // Escape single quotes within strings:
 'Note the backslash before the \'single quotes\'';
+### object:
+Object declarations made on a single line if they are short.When an object declaration is  long to fit in one line,there must be one property per line. Property names only need to be quoted if they are reserved words or contain special characters. When an object or array is too long to fit on one line, each member must be placed on its own line and each line ended by a comma.> example`// Preferred
+var obj = {
+    ready: 9,
+    when: 4,
+    'you are': 15,
+};
+var arr = [
+    9,
+    4,
+    15,
+];
+ 
+// Acceptable for small objects and arrays
+var obj = { ready: 9, when: 4, 'you are': 15 };
+var arr = [ 9, 4, 15 ];
+ 
+// Bad
+var obj = { ready: 9,
+    when: 4, 'you are': 15 };
+var arr = [ 9,
+    4, 15 ];`
 
