@@ -28,10 +28,10 @@ These rules encourage liberal spacing for improved developer readability.The min
 
 ### Strings:
 Use single-quotes for string literals:> 
-1.  var myStr = 'strings should be contained in single quotes';
+1.  var myStr = 'strings should be contained in single quotes';> 
 When a string contains single quotes, they need to be escaped with a backslash (\):
 
-1. // Escape single quotes within strings:
+1. Escape single quotes within strings:> 
 'Note the backslash before the \'single quotes\'';
 ### object:
 Object declarations made on a single line if they are short.When an object declaration is  long to fit in one line,there must be one property per line. Property names only need to be quoted if they are reserved words or contain special characters. When an object or array is too long to fit on one line, each member must be placed on its own line and each line ended by a comma.
