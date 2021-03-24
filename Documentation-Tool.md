@@ -1,5 +1,3 @@
-### **Documentation Tool**
-
 **Documentation Tool 1:** JSDoc 
 
 **Installation process:**
