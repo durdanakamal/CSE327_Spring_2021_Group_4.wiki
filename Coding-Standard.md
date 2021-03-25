@@ -36,15 +36,17 @@ When a string contains single quotes, they need to be escaped with a backslash (
 ### object:
 Object declarations made on a single line if they are short.When an object declaration is  long to fit in one line,there must be one property per line. Property names only need to be quoted if they are reserved words or contain special characters. When an object or array is too long to fit on one line, each member must be placed on its own line and each line ended by a comma.
 example:
-var map = {
-    ready: 9,
-    when: 4,
-    'you are': 15
+     
+      var map = {
+       ready: 9,
+       when: 4,
+       'you are': 15
 };
 
 // Acceptable for small objects
 var map = { ready: 9, when: 4, 'you are': 15 };
 
 // Bad
-var map = { ready: 9,
-    when: 4, 'you are': 15 };
+   
+       var map = { ready: 9,
+        when: 4, 'you are': 15 };
