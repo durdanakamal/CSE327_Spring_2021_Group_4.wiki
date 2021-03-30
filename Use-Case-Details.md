@@ -1,9 +1,7 @@
 # Use Case Details
 
 ## Title: Register New House
-**Actor:**
-***
- User
+**Actor:** User
 
 **Scenario:**
     1. Users have to update his house locaiton on map.
