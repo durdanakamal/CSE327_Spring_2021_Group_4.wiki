@@ -15,6 +15,7 @@ Agenda: We shall begin working on our project that will continue throughout the 
 * Choice of framework
 * Choice of programming language
 * unit testing tool
+* Write about feature division
 ### To-do:
 * 1 member has been assigned to work on the map functionalities
 * All members will work on unit testing tool
