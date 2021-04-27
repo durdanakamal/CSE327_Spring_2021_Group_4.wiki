@@ -18,3 +18,8 @@
        to discuss the progress of members.
 
     2. we have  figure out which feature to work on this project.
+    3. Shahriar Jabin Abir(AB) will work on create account.
+    4. Salman Sahel (SS) will work on registar new house, update map, removing list, place market, update house details.
+    5. Sifat Anwar (SA) will work on Display house info, click Interseted.
+    6. Durdana Kamal (DR) will work on login, check Notifications, click clear.
+    7. Sadia Monisa(SM) will work on  apply filtar, min/max cost, min/max number of rooms.
